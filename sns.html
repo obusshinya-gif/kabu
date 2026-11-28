@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>リンク集｜証券口座えらびノート</title>
+<meta name="description" content="TikTok・SNSから来た方向けのリンク集。投資を始めるための証券口座や、毎朝の注目株5選の動画、おすすめアイテムをまとめています。">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://obusshinya-gif.github.io/kabu/sns.html">
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: 帳簿のような罫線の上に、左寄せの見出しと縦に並ぶ口座カード。CTAは各カードの右下に固定位置 */
+:root{
+  --paper:#f7f8fa; --sheet:#ffffff; --ink:#14213a; --muted:#5a6578;
+  --rule:#dde2ea; --navy:#1d3a6e; --navy-ink:#ffffff; --brass:#a7802f; --brass-soft:#f3ecdc;
+  --display:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
+  --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0f1522; --sheet:#161e2e; --ink:#e7ebf2; --muted:#9aa5b8;
+  --rule:#2a3448; --navy:#8fb0e8; --navy-ink:#0f1522; --brass:#d4b06a; --brass-soft:#2a2516; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0f1522; --sheet:#161e2e; --ink:#e7ebf2; --muted:#9aa5b8;
+  --rule:#2a3448; --navy:#8fb0e8; --navy-ink:#0f1522; --brass:#d4b06a; --brass-soft:#2a2516; color-scheme:dark}
+
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.85;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:820px;margin:0 auto}
+a{color:var(--navy)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+
+.prbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);
+  display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:10px;font-size:12px;color:var(--muted)}
+.pr{font-family:var(--mono);letter-spacing:.12em;border:1px solid var(--brass);color:var(--brass);padding:1px 8px;border-radius:2px}
+
+header.hero{padding-block:56px 40px;display:grid;gap:18px}
+.eyebrow{font-size:13px;letter-spacing:.14em;color:var(--brass);font-weight:700}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,6vw,46px);line-height:1.35;margin:0;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--brass-soft) 62%)}
+.lead{color:var(--muted);max-width:36em;margin:0}
+
+section{padding-block:40px;border-top:1px solid var(--rule)}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(22px,4vw,28px);margin:0 0 20px;text-wrap:balance}
+h3{margin:0;font-size:20px;font-family:var(--display);font-weight:800}
+
+.cards{display:grid;gap:20px}
+.card{background:var(--sheet);border:1px solid var(--rule);border-radius:6px;padding:24px;display:grid;gap:14px}
+.card-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.tag{font-size:12px;color:var(--muted);letter-spacing:.06em}
+.card p{margin:0;min-width:0}
+.points{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.points li{padding-left:1.3em;position:relative}
+.points li::before{content:"";position:absolute;left:0;top:.8em;width:.55em;height:1px;background:var(--brass)}
+.cta{justify-self:start;display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:var(--navy-ink);
+  text-decoration:none;font-weight:700;padding:12px 22px;border-radius:4px;transition:transform .15s}
+.cta:hover{transform:translateY(-1px)}
+.cta.ghost{background:transparent;color:var(--navy);border:1px solid var(--navy)}
+.note{font-size:13px;color:var(--muted)}
+.banner{display:flex;justify-content:center;padding-top:6px}
+.banner img{display:block;max-width:100%;height:auto}
+.banner .px{position:absolute;width:1px;height:1px}
+
+.table-wrap{overflow-x:auto;border:1px solid var(--rule);border-radius:6px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+thead th{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:.06em}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+tbody th{font-weight:700;white-space:nowrap}
+
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding-block:14px;border-bottom:1px dashed var(--rule);counter-increment:s}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(s);font-family:var(--mono);color:var(--brass);font-size:22px;line-height:1.4}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:15px}
+
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.book{background:var(--sheet);border:1px solid var(--rule);border-radius:6px;padding:20px;display:grid;gap:10px;align-content:start}
+.book .author{font-size:13px;color:var(--muted);margin-top:-6px}
+.book .cat{font-size:12px;color:var(--brass);letter-spacing:.1em;font-weight:700}
+
+.follow{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:12px}
+.follow-card{background:var(--sheet);border:1px solid var(--rule);border-radius:6px;padding:22px;display:grid;gap:8px;align-content:start;
+  color:var(--ink);text-decoration:none;transition:border-color .15s}
+.follow-card:hover{border-color:var(--navy)}
+.follow-card .cat{font-size:12px;color:var(--brass);letter-spacing:.1em;font-weight:700}
+.follow-card .handle{font-family:var(--mono);font-size:13px;color:var(--navy)}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.yt{width:100%;max-width:340px;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000;border:1px solid var(--rule)}
+.yt iframe{width:100%;height:100%;border:0;display:block}
+.hero-links{display:flex;flex-wrap:wrap;gap:10px}
+footer{border-top:1px solid var(--rule);padding-block:28px 48px;font-size:13px;color:var(--muted);display:grid;gap:8px}
+footer p{margin:0}
+footer .about{margin-top:12px;padding-top:12px;border-top:1px dashed var(--rule)}
+footer .about+.about{margin-top:0;padding-top:0;border-top:0}
+footer .about a{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.cta{transition:none}}
+
+
+.bio{max-width:480px;margin:0 auto}
+.bio-head{text-align:center;padding-block:32px 8px;display:grid;gap:10px;justify-items:center}
+.bio-head h1{font-size:clamp(24px,6vw,30px)}
+.bio-head p{margin:0;color:var(--muted);font-size:14px}
+.stack{display:grid;gap:14px;padding-block:16px}
+.lk{display:grid;gap:6px;padding:16px 18px;border-radius:10px;background:var(--sheet);border:1.5px solid var(--rule);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.lk:hover{border-color:var(--navy);transform:translateY(-1px)}
+.lk .k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--brass)}
+.lk b{font-size:17px;line-height:1.5}
+.lk span.d{font-size:13px;color:var(--muted);line-height:1.6}
+.lk.main{background:var(--navy);border-color:var(--navy);color:var(--navy-ink)}
+.lk.main .d{color:var(--navy-ink);opacity:.85}
+.bn{display:grid;gap:8px;justify-items:center;padding:16px;border-radius:10px;background:var(--sheet);border:1.5px solid var(--rule)}
+.bn img.ad{display:block;max-width:100%;height:auto;border-radius:4px}
+.bn .cap{font-size:13px;color:var(--muted);text-align:center;line-height:1.6}
+.bn .cap a{font-weight:700}
+.px{position:absolute;width:1px;height:1px}
+.grp{font-family:var(--display);font-weight:800;font-size:18px;margin:18px 0 0}
+.warn{font-size:12.5px;color:var(--muted);line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap bio">
+  <div class="prbar">
+    <span class="pr">PR</span>
+    <span>このページは広告(アフィリエイトリンク)を含みます</span>
+  </div>
+
+  <header class="bio-head">
+    <h1>しんやの投資ノート</h1>
+    <p>米国株・日本株・金銀の注目ポイントを毎日発信しています。<br>動画で気になった銘柄は、ここから口座を開いてチェックできます。</p>
+  </header>
+
+  <div class="stack">
+    <p class="grp">証券口座をひらく</p>
+
+    <div class="bn">
+      <a href="https://px.a8.net/svt/ejp?a8mat=4BEH58+BH6ULU+1WP2+15P77L" rel="sponsored nofollow noopener" target="_blank"><img class="ad" border="0" width="300" height="250" alt="DMM.com証券 TOSSY" src="https://www28.a8.net/svt/bgt?aid=261015884694&amp;wid=001&amp;eno=01&amp;mid=s00000008903007004000&amp;mc=1"></a>
+      <img class="px" border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BEH58+BH6ULU+1WP2+15P77L" alt="">
+      <p class="cap"><a href="https://px.a8.net/svt/ejp?a8mat=4BEH58+BH6ULU+1WP2+15P77L" rel="sponsored nofollow noopener" target="_blank">DMM.com証券「TOSSY」</a><br>株・FX・暗号資産・金や原油まで、アプリひとつで取引</p>
+    </div>
+
+    <div class="bn">
+      <a href="https://px.a8.net/svt/ejp?a8mat=4BEGDC+5GH2EQ+3XCC+6IHCX" rel="sponsored nofollow noopener" target="_blank"><img class="ad" border="0" width="300" height="250" alt="松井証券" src="https://www29.a8.net/svt/bgt?aid=261014880330&amp;wid=001&amp;eno=01&amp;mid=s00000018318001094000&amp;mc=1"></a>
+      <img class="px" border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BEGDC+5GH2EQ+3XCC+6IHCX" alt="">
+      <p class="cap"><a href="https://px.a8.net/svt/ejp?a8mat=4BEGDC+5GH2EQ+3XCC+6IHCX" rel="sponsored nofollow noopener" target="_blank">松井証券</a><br>日本株とサポートに定評のある老舗ネット証券</p>
+    </div>
+
+    <p class="warn">口座開設は無料です。株やCFDの取引には元本割れのリスクがあります。条件は変わることがあるので、必ず各社の公式サイトで確認してください。</p>
+
+    <p class="grp">毎日の発信</p>
+    <a class="lk main" href="https://www.youtube.com/@shinya927/shorts" target="_blank" rel="noopener">
+      <span class="k">YOUTUBE</span><b>毎朝の注目株5選(10秒動画)</b><span class="d">日経平均と米国株の動きを毎朝まとめています</span>
+    </a>
+    <a class="lk" href="https://note.com/shinya_0708" target="_blank" rel="noopener">
+      <span class="k">NOTE</span><b>米国株・日本株・金銀の解説記事</b><span class="d">動画より詳しく、毎日の相場を文章で読めます</span>
+    </a>
+    <a class="lk" href="./" >
+      <span class="k">WEB</span><b>証券口座えらびノート(本サイト)</b><span class="d">口座の比較表、新NISA・金銀投資の解説、おすすめの本</span>
+    </a>
+
+    <p class="grp">そのほかのおすすめ</p>
+    <a class="lk" href="https://px.a8.net/svt/ejp?a8mat=4BGTLJ+AHGV2Y+5YEW+5YJRM" target="_blank" rel="sponsored nofollow noopener">
+      <span class="k">PR</span><b>1枚から作れるオリジナルTシャツ【NICE Tシャツ】</b><span class="d">デザイン不要で、最短翌日に出荷</span>
+    </a>
+    <img class="px" border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGTLJ+AHGV2Y+5YEW+5YJRM" alt="">
+    <a class="lk" href="https://px.a8.net/svt/ejp?a8mat=4BEGDC+SKTTE+50+2HE8HE" target="_blank" rel="sponsored nofollow noopener">
+      <span class="k">PR</span><b>自分のサイトを持つなら【お名前.com】</b><span class="d">独自ドメインの取得</span>
+    </a>
+    <a class="lk" href="https://room.rakuten.co.jp/room_67c5f2cbb0/items" target="_blank" rel="sponsored noopener">
+      <span class="k">楽天ROOM</span><b>趣味のおすすめアイテム</b><span class="d">釣りやゴルフで使っているもの</span>
+    </a>
+  </div>
+
+  <footer>
+    <p>本ページは情報提供を目的としたもので、特定の銘柄・金融商品の売買を推奨するものではありません。投資判断はご自身の責任でお願いします。</p>
+    <p>本ページのリンクにはアフィリエイトリンクが含まれます。</p>
+  </footer>
+</div>
+</body>
+</html>
