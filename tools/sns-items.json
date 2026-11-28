@@ -1,0 +1,40 @@
+[
+  {
+    "date": "2026-11-26",
+    "tag": "ファッション・グッズ",
+    "title": "1枚からOK！オリジナルTシャツが作れる【NICE Tシャツ】",
+    "body": "イベントやチームのおそろい、推しグッズ、プレゼントに。デザインの知識がなくても、1枚から注文でき、最短で翌日に出荷されます。",
+    "points": ["1枚から注文できる", "デザイン不要", "最短翌日出荷"],
+    "href": "https://px.a8.net/svt/ejp?a8mat=4BGTLJ+AHGV2Y+5YEW+5YJRM",
+    "cta": "NICE Tシャツを見る",
+    "pixel": "https://www11.a8.net/0.gif?a8mat=4BGTLJ+AHGV2Y+5YEW+5YJRM"
+  },
+  {
+    "date": "2026-11-25",
+    "tag": "趣味",
+    "title": "釣り・ゴルフで使っているアイテムまとめ【楽天ROOM】",
+    "body": "趣味で実際に使っているもの、次に買いたいものを楽天ROOMに集めています。道具選びの参考にどうぞ。",
+    "points": ["釣り道具", "ゴルフ用品", "楽天ポイントが貯まる"],
+    "href": "https://room.rakuten.co.jp/room_67c5f2cbb0/items",
+    "cta": "楽天ROOMを見る",
+    "rel": "sponsored noopener"
+  },
+  {
+    "date": "2026-10-15",
+    "tag": "ネット・Web",
+    "title": "自分のサイトやブログを始めるなら独自ドメイン【お名前.com】",
+    "body": "ブログ、ポートフォリオ、お店のホームページに。自分だけのURL(ドメイン)を取ると、覚えてもらいやすく、信頼感も上がります。",
+    "points": ["好きな名前でURLを作れる"],
+    "href": "https://px.a8.net/svt/ejp?a8mat=4BEGDC+SKTTE+50+2HE8HE",
+    "cta": "ドメインを探す"
+  },
+  {
+    "date": "2026-10-15",
+    "tag": "お買い物",
+    "title": "楽天市場のおすすめショップ",
+    "body": "楽天ポイントを貯めながらお買い物できます。",
+    "points": ["楽天ポイントが貯まる"],
+    "href": "https://hb.afl.rakuten.co.jp/hsc/5883c5f3.ca502aca.33df7903.8adc33ed/?link_type=hybrid_url&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJoeWJyaWRfdXJsIiwiY29sIjoxLCJjYXQiOiIxMDIiLCJiYW4iOjE1MjQxNTEsImFtcCI6ZmFsc2V9",
+    "cta": "楽天市場で見る"
+  }
+]
