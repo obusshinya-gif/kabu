@@ -99,6 +99,20 @@ footer .about{margin-top:12px;padding-top:12px;border-top:1px dashed var(--rule)
 footer .about+.about{margin-top:0;padding-top:0;border-top:0}
 footer .about a{color:var(--muted)}
 @media (prefers-reduced-motion:reduce){.cta{transition:none}}
+
+.switch{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-block:8px 28px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 41px);z-index:4;background:var(--paper)}
+.switch-btn{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:4px;padding:16px 18px;border-radius:8px;border:1.5px solid var(--navy);background:var(--sheet);color:var(--ink);transition:background .15s,color .15s}
+.switch-btn:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.switch-btn[aria-selected="true"]{background:var(--navy);color:var(--navy-ink)}
+.switch-kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--brass)}
+.switch-btn[aria-selected="true"] .switch-kicker{color:var(--brass-soft)}
+.switch-title{font-family:var(--display);font-weight:800;font-size:clamp(17px,3.4vw,22px);line-height:1.35}
+.switch-desc{font-size:12.5px;line-height:1.6;opacity:.85}
+.js .panel[hidden]{display:none!important}
+.pr-note{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);margin:0 0 4px}
+.px1{position:absolute;width:1px;height:1px}
+@media (max-width:480px){.switch{gap:8px}.switch-btn{padding:12px 12px}.switch-desc{display:none}}
+@media (prefers-reduced-motion:reduce){.switch-btn{transition:none}}
 </style>
 
 </head>
@@ -118,6 +132,92 @@ footer .about a{color:var(--muted)}
     </div>
   </header>
 
+  <nav class="switch" role="tablist" aria-label="表示する内容を選ぶ">
+    <button type="button" class="switch-btn" role="tab" id="tab-invest" aria-controls="panel-invest" aria-selected="true" data-panel="invest">
+      <span class="switch-kicker">投資</span>
+      <span class="switch-title">相場と投資の情報</span>
+      <span class="switch-desc">毎朝の注目株5選・読みもの・口座開設の流れ</span>
+    </button>
+    <button type="button" class="switch-btn" role="tab" id="tab-pr" aria-controls="panel-pr" aria-selected="false" data-panel="pr">
+      <span class="switch-kicker">PR</span>
+      <span class="switch-title">おすすめの口座・本</span>
+      <span class="switch-desc">証券口座の比較・投資の本・そのほかのおすすめ(広告)</span>
+    </button>
+  </nav>
+
+  <div class="panel" id="panel-invest" role="tabpanel" aria-labelledby="tab-invest">
+  <section id="youtube">
+    <h2>毎朝の注目株5選</h2>
+    <p class="note" style="margin:0 0 16px">日経平均・米国株の動きと、その日の注目株5銘柄を10秒の動画にまとめて毎朝更新しています。最新の動画から順に再生されます。</p>
+    <div class="yt">
+      <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUhDfjdcUUxxQ6ckAR1W7bLw&amp;rel=0" title="SHIN NAKA 毎朝の注目株5選" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p style="margin-top:16px"><a class="cta ghost" href="https://www.youtube.com/@shinya927/shorts" target="_blank" rel="noopener">YouTubeチャンネルを見る →</a></p>
+  </section>
+
+  <section id="read">
+    <h2>読みもの</h2>
+    <div class="next">
+      <a class="follow-card" href="nisa.html"><span class="cat">記事</span><b>新NISAの証券口座の選び方</b><span class="note">SBI・楽天・松井をクレカ積立・手数料・品ぞろえで比較</span><span class="handle">読む →</span></a>
+      <a class="follow-card" href="gold-silver.html"><span class="cat">記事</span><b>金・銀に投資する4つの方法</b><span class="note">純金積立・ETF・投資信託・地金の違い</span><span class="handle">読む →</span></a>
+      <a class="follow-card" href="haito-sheet.html"><span class="cat">記事</span><b>NISAと特定口座、配当の手取りはいくら違う？</b><span class="note">年間配当10万円で、日本株・米国株の手取りを比較</span><span class="handle">読む →</span></a>
+    </div>
+  </section>
+
+  <section id="steps">
+    <h2>口座開設の流れ</h2>
+    <ol class="steps">
+      <li><div><b>公式サイトから申し込み</b><span>氏名・住所・メールアドレスなどを入力します。</span></div></li>
+      <li><div><b>本人確認書類を提出</b><span>マイナンバーカードがあるとスマホで完結しやすくなります。</span></div></li>
+      <li><div><b>審査・口座開設の通知</b><span>審査後、ログイン情報がメールや郵送で届きます。</span></div></li>
+      <li><div><b>入金して取引スタート</b><span>まずは少額から。記事の銘柄をウォッチリストに入れてみましょう。</span></div></li>
+    </ol>
+  </section>
+
+  <section id="tools">
+    <h2>配当を管理するシート</h2>
+    <p class="note" style="margin:0 0 16px">保有銘柄を入力するだけで、評価額・損益・配当利回りがわかるExcelシートを作りました。完全版では、NISA／特定口座ごとの税引後の配当や月別グラフも自動で出せます。Googleスプレッドシートでも使えます。</p>
+    <div class="follow">
+      <a class="follow-card" href="https://note.com/shinya_0708/n/nb1b468427165" target="_blank" rel="noopener">
+        <img src="img/haito-sheet-free.jpg" width="600" height="600" alt="配当・資産管理シート 無料版" loading="lazy" style="border-radius:4px;width:100%;height:auto">
+        <span class="cat">無料版・0円</span>
+        <b>10銘柄まで使えるお試し版</b>
+        <span class="note">評価額・損益・配当利回り・予想年間配当（税引前）</span>
+        <span class="handle">noteで無料ダウンロード →</span>
+      </a>
+      <a class="follow-card" href="https://note.com/shinya_0708/n/n2078a668fa33" target="_blank" rel="noopener">
+        <img src="img/haito-sheet-full.jpg" width="600" height="600" alt="配当・資産管理シート 完全版" loading="lazy" style="border-radius:4px;width:100%;height:auto">
+        <span class="cat">完全版・980円</span>
+        <b>税引後の配当を自動計算</b>
+        <span class="note">NISA／特定口座対応、配当受取記録と月別グラフ、目標達成率、200銘柄</span>
+        <span class="handle">noteで見る →</span>
+      </a>
+    </div>
+    <p class="note">シートは記録・管理用のツールで、特定の銘柄の売買を勧めるものではありません。</p>
+  </section>
+
+  <section id="follow">
+    <h2>しんやの投資ノート</h2>
+    <div class="follow">
+      <a class="follow-card" href="https://note.com/shinya_0708" target="_blank" rel="noopener">
+        <span class="cat">note</span>
+        <b>米国株・日本株・金銀の注目ポイントを毎日更新</b>
+        <span class="note">はじめましての自己紹介記事から、最新の相場メモまで読めます。</span>
+        <span class="handle">note.com/shinya_0708 →</span>
+      </a>
+      <a class="follow-card" href="https://www.youtube.com/@shinya927/shorts" target="_blank" rel="noopener">
+        <span class="cat">YouTube</span>
+        <b>注目株5選を10秒のショート動画で</b>
+        <span class="note">毎朝、日経平均と米国株の動きをまとめています。</span>
+        <span class="handle">@shinya927 →</span>
+      </a>
+    </div>
+    <p class="note">最近の記事:「はじめまして、しんやです｜共通の趣味や悩みを持つ人とつながるため」</p>
+  </section>
+  </div>
+
+  <div class="panel" id="panel-pr" role="tabpanel" aria-labelledby="tab-pr">
+    <p class="pr-note"><span class="pr">PR</span>このタブのリンクは広告(アフィリエイトリンク)です。</p>
   <section id="accounts">
     <h2>おすすめの証券口座</h2>
     <div class="cards">
@@ -200,38 +300,6 @@ footer .about a{color:var(--muted)}
     </div>
   </section>
 
-  <section id="steps">
-    <h2>口座開設の流れ</h2>
-    <ol class="steps">
-      <li><div><b>公式サイトから申し込み</b><span>氏名・住所・メールアドレスなどを入力します。</span></div></li>
-      <li><div><b>本人確認書類を提出</b><span>マイナンバーカードがあるとスマホで完結しやすくなります。</span></div></li>
-      <li><div><b>審査・口座開設の通知</b><span>審査後、ログイン情報がメールや郵送で届きます。</span></div></li>
-      <li><div><b>入金して取引スタート</b><span>まずは少額から。記事の銘柄をウォッチリストに入れてみましょう。</span></div></li>
-    </ol>
-  </section>
-
-  <section id="tools">
-    <h2>配当を管理するシート</h2>
-    <p class="note" style="margin:0 0 16px">保有銘柄を入力するだけで、評価額・損益・配当利回りがわかるExcelシートを作りました。完全版では、NISA／特定口座ごとの税引後の配当や月別グラフも自動で出せます。Googleスプレッドシートでも使えます。</p>
-    <div class="follow">
-      <a class="follow-card" href="https://note.com/shinya_0708/n/nb1b468427165" target="_blank" rel="noopener">
-        <img src="img/haito-sheet-free.jpg" width="600" height="600" alt="配当・資産管理シート 無料版" loading="lazy" style="border-radius:4px;width:100%;height:auto">
-        <span class="cat">無料版・0円</span>
-        <b>10銘柄まで使えるお試し版</b>
-        <span class="note">評価額・損益・配当利回り・予想年間配当（税引前）</span>
-        <span class="handle">noteで無料ダウンロード →</span>
-      </a>
-      <a class="follow-card" href="https://note.com/shinya_0708/n/n2078a668fa33" target="_blank" rel="noopener">
-        <img src="img/haito-sheet-full.jpg" width="600" height="600" alt="配当・資産管理シート 完全版" loading="lazy" style="border-radius:4px;width:100%;height:auto">
-        <span class="cat">完全版・980円</span>
-        <b>税引後の配当を自動計算</b>
-        <span class="note">NISA／特定口座対応、配当受取記録と月別グラフ、目標達成率、200銘柄</span>
-        <span class="handle">noteで見る →</span>
-      </a>
-    </div>
-    <p class="note">シートは記録・管理用のツールで、特定の銘柄の売買を勧めるものではありません。</p>
-  </section>
-
   <section id="books">
     <h2>投資の勉強に役立つ本</h2>
     <div class="books">
@@ -266,49 +334,6 @@ footer .about a{color:var(--muted)}
     </div>
   </section>
 
-  <section id="youtube">
-    <h2>毎朝の注目株5選</h2>
-    <p class="note" style="margin:0 0 16px">日経平均・米国株の動きと、その日の注目株5銘柄を10秒の動画にまとめて毎朝更新しています。最新の動画から順に再生されます。</p>
-    <div class="yt">
-      <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=UUhDfjdcUUxxQ6ckAR1W7bLw&amp;rel=0" title="SHIN NAKA 毎朝の注目株5選" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </div>
-    <p style="margin-top:16px"><a class="cta ghost" href="https://www.youtube.com/@shinya927/shorts" target="_blank" rel="noopener">YouTubeチャンネルを見る →</a></p>
-  </section>
-
-  <section id="read">
-    <h2>読みもの</h2>
-    <div class="next">
-      <a class="follow-card" href="nisa.html"><span class="cat">記事</span><b>新NISAの証券口座の選び方</b><span class="note">SBI・楽天・松井をクレカ積立・手数料・品ぞろえで比較</span><span class="handle">読む →</span></a>
-      <a class="follow-card" href="gold-silver.html"><span class="cat">記事</span><b>金・銀に投資する4つの方法</b><span class="note">純金積立・ETF・投資信託・地金の違い</span><span class="handle">読む →</span></a>
-      <a class="follow-card" href="haito-sheet.html"><span class="cat">記事</span><b>NISAと特定口座、配当の手取りはいくら違う？</b><span class="note">年間配当10万円で、日本株・米国株の手取りを比較</span><span class="handle">読む →</span></a>
-    </div>
-  </section>
-
-  <section id="follow">
-    <h2>しんやの投資ノート</h2>
-    <div class="follow">
-      <a class="follow-card" href="https://note.com/shinya_0708" target="_blank" rel="noopener">
-        <span class="cat">note</span>
-        <b>米国株・日本株・金銀の注目ポイントを毎日更新</b>
-        <span class="note">はじめましての自己紹介記事から、最新の相場メモまで読めます。</span>
-        <span class="handle">note.com/shinya_0708 →</span>
-      </a>
-      <a class="follow-card" href="https://www.youtube.com/@shinya927/shorts" target="_blank" rel="noopener">
-        <span class="cat">YouTube</span>
-        <b>注目株5選を10秒のショート動画で</b>
-        <span class="note">毎朝、日経平均と米国株の動きをまとめています。</span>
-        <span class="handle">@shinya927 →</span>
-      </a>
-      <a class="follow-card" href="https://room.rakuten.co.jp/room_67c5f2cbb0/items" target="_blank" rel="sponsored noopener">
-        <span class="cat">楽天ROOM</span>
-        <b>趣味のおすすめアイテム</b>
-        <span class="note">釣りやゴルフなど、趣味で使っているもの・気になるものを集めています。</span>
-        <span class="handle">楽天ROOMを見る →</span>
-      </a>
-    </div>
-    <p class="note">最近の記事:「はじめまして、しんやです｜共通の趣味や悩みを持つ人とつながるため」</p>
-  </section>
-
   <section id="rakuten">
     <h2>楽天市場でチェック</h2>
     <div class="follow">
@@ -321,13 +346,75 @@ footer .about a{color:var(--muted)}
     </div>
   </section>
 
+  <section id="other">
+    <h2>そのほかのおすすめ</h2>
+    <div class="follow">
+      <a class="follow-card" href="https://room.rakuten.co.jp/room_67c5f2cbb0/items" target="_blank" rel="sponsored noopener">
+        <span class="cat">楽天ROOM</span>
+        <b>趣味のおすすめアイテム</b>
+        <span class="note">釣りやゴルフなど、趣味で使っているもの・気になるものを集めています。</span>
+        <span class="handle">楽天ROOMを見る →</span>
+      </a>
+      <a class="follow-card" href="https://px.a8.net/svt/ejp?a8mat=4BEGDC+SKTTE+50+2HE8HE" target="_blank" rel="sponsored nofollow noopener">
+        <span class="cat">お名前.com</span>
+        <b>自分の発信サイトを持ちたい方へ</b>
+        <span class="note">独自ドメインを取ると、サイトのURLを自分の名前にできます。</span>
+        <span class="handle">ドメインを探す →</span>
+      </a>
+      <a class="follow-card" href="https://px.a8.net/svt/ejp?a8mat=4BGTLJ+AHGV2Y+5YEW+5YJRM" target="_blank" rel="sponsored nofollow noopener">
+        <span class="cat">NICE Tシャツ</span>
+        <b>1枚から作れるオリジナルTシャツ</b>
+        <span class="note">デザイン不要で、最短翌日に出荷されます。</span>
+        <span class="handle">詳しく見る →</span>
+      </a>
+    </div>
+    <img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGTLJ+AHGV2Y+5YEW+5YJRM" alt="" class="px1">
+  </section>
+  </div>
+
+
+
+
+
+
+
+
+
+
   <footer>
     <p>本ページは情報提供を目的としたもので、特定の銘柄・金融商品の売買を推奨するものではありません。投資判断はご自身の責任でお願いします。</p>
     <p>本ページのリンクにはアフィリエイトリンクが含まれます。</p>
-    <p class="about">自分の発信サイトを持ちたい方へ:<a href="https://px.a8.net/svt/ejp?a8mat=4BEGDC+SKTTE+50+2HE8HE" target="_blank" rel="sponsored nofollow noopener">ドメイン取得はお名前.com</a></p>
-    <p class="about">オリジナルグッズを作りたい方へ:<a href="https://px.a8.net/svt/ejp?a8mat=4BGTLJ+AHGV2Y+5YEW+5YJRM" target="_blank" rel="sponsored nofollow noopener">1枚から作れるオリジナルTシャツ【NICE Tシャツ】</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGTLJ+AHGV2Y+5YEW+5YJRM" alt="" style="position:absolute;width:1px;height:1px"></p>
   </footer>
 </div>
 
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var btns=[].slice.call(document.querySelectorAll('.switch-btn'));
+  function show(name,scroll){
+    btns.forEach(function(b){
+      var on=b.dataset.panel===name;
+      b.setAttribute('aria-selected',on?'true':'false');
+      b.tabIndex=on?0:-1;
+      document.getElementById('panel-'+b.dataset.panel).hidden=!on;
+    });
+    if(scroll){var n=document.querySelector('.switch');window.scrollTo({top:n.getBoundingClientRect().top+window.scrollY-40,behavior:'smooth'});}
+  }
+  btns.forEach(function(b,i){
+    b.addEventListener('click',function(){show(b.dataset.panel,true);history.replaceState(null,'','#'+(b.dataset.panel==='pr'?'pr':'invest'));});
+    b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var o=btns[(i+1)%btns.length];o.focus();o.click();}});
+  });
+  function fromHash(){
+    var h=location.hash.slice(1);
+    if(h==='pr'||h==='invest'){show(h,false);return;}
+    var el=h&&document.getElementById(h);
+    var panel=el&&el.closest('.panel');
+    show(panel?panel.id.replace('panel-',''):'invest',false);
+    if(el) el.scrollIntoView();
+  }
+  fromHash();
+  window.addEventListener('hashchange',fromHash);
+})();
+</script>
 </body>
 </html>
