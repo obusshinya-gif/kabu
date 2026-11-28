@@ -44,9 +44,6 @@ page = f'''<!doctype html>
   --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
   color-scheme:light;
 }}
-@media (prefers-color-scheme: dark){{:root{{
-  --bg:#111a1c; --card:#18252a; --ink:#e9efef; --muted:#9fb0b3; --line:#2a3a3f;
-  --teal:#4fc1b8; --teal-ink:#0d1517; --sun:#f5c842; --sun-soft:#2e2812; --pr:#ff7b6b; color-scheme:dark}}}}
 *{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));

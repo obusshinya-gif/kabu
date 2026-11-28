@@ -18,18 +18,13 @@
 <style>
 /* Layout: 帳簿のような罫線の上に、左寄せの見出しと縦に並ぶ口座カード。CTAは各カードの右下に固定位置 */
 :root{
-  --paper:#f7f8fa; --sheet:#ffffff; --ink:#14213a; --muted:#5a6578;
+  --paper:#fdfdfb; --sheet:#ffffff; --ink:#14213a; --muted:#5a6578;
   --rule:#dde2ea; --navy:#1d3a6e; --navy-ink:#ffffff; --brass:#a7802f; --brass-soft:#f3ecdc;
   --display:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
   --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:light;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#0f1522; --sheet:#161e2e; --ink:#e7ebf2; --muted:#9aa5b8;
-  --rule:#2a3448; --navy:#8fb0e8; --navy-ink:#0f1522; --brass:#d4b06a; --brass-soft:#2a2516; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --paper:#0f1522; --sheet:#161e2e; --ink:#e7ebf2; --muted:#9aa5b8;
-  --rule:#2a3448; --navy:#8fb0e8; --navy-ink:#0f1522; --brass:#d4b06a; --brass-soft:#2a2516; color-scheme:dark}
 
 body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.85;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
