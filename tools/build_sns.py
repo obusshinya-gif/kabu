@@ -83,6 +83,14 @@ footer{{border-top:1px solid var(--line);padding-block:20px 40px;font-size:12.5p
 footer p{{margin:0}}
 @media (prefers-reduced-motion:reduce){{.go{{transition:none}}}}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CGW07G4K3Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-CGW07G4K3Q');
+</script>
 </head>
 <body>
 <div class="wrap">
