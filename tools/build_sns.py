@@ -9,14 +9,15 @@ updated = items[0]['date'] if items else ''
 
 def card(it, i):
     d = datetime.date.fromisoformat(it['date'])
-    rel = it.get('rel', 'sponsored nofollow noopener')
+    is_pr = it.get('pr', True)
+    rel = it.get('rel', 'sponsored nofollow noopener' if is_pr else 'noopener')
     pts = ''.join(f'<li>{e(p)}</li>' for p in it.get('points', []))
     banner = ''
     if it.get('banner'):
         banner = f'<a class="bnr" href="{e(it["href"])}" target="_blank" rel="{rel}"><img src="{e(it["banner"])}" alt="{e(it["title"])}" width="{it.get("bw",300)}" height="{it.get("bh",250)}" loading="lazy"></a>'
     px = f'<img class="px" src="{e(it["pixel"])}" width="1" height="1" alt="">' if it.get('pixel') else ''
     return f'''    <article class="post{' first' if i==0 else ''}" data-date="{it['date']}">
-      <div class="meta"><time datetime="{it['date']}">{d.year}.{d.month:02d}.{d.day:02d}</time><span class="tag">{e(it['tag'])}</span><span class="badge-pr">PR</span><span class="badge-new" hidden>NEW</span></div>
+      <div class="meta"><time datetime="{it['date']}">{d.year}.{d.month:02d}.{d.day:02d}</time><span class="tag">{e(it['tag'])}</span>{'<span class="badge-pr">PR</span>' if is_pr else '<span class="badge-own">オリジナル</span>'}<span class="badge-new" hidden>NEW</span></div>
       <h2><a href="{e(it['href'])}" target="_blank" rel="{rel}">{e(it['title'])}</a></h2>
       {banner}<p>{e(it['body'])}</p>
       {f'<ul class="pts">{pts}</ul>' if pts else ''}
@@ -68,6 +69,7 @@ a{{color:var(--teal)}}
 .meta time{{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}}
 .tag{{background:var(--sun-soft);color:var(--ink);border-radius:999px;padding:1px 10px}}
 .badge-pr{{color:var(--pr);border:1.5px solid var(--pr);border-radius:4px;padding:0 6px;font-weight:700;font-size:11px;letter-spacing:.08em}}
+.badge-own{{color:var(--teal);border:1.5px solid var(--teal);border-radius:4px;padding:0 6px;font-weight:700;font-size:11px}}
 .badge-new{{background:var(--pr);color:#fff;border-radius:4px;padding:0 7px;font-weight:700;font-size:11px;letter-spacing:.08em}}
 .post h2{{font-family:var(--display);font-weight:800;font-size:clamp(19px,5vw,23px);line-height:1.45;margin:0;text-wrap:balance}}
 .post h2 a{{color:var(--ink);text-decoration:none}}
